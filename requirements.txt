@@ -1,0 +1,6 @@
+streamlit>=1.37
+requests
+pyyaml
+defusedxml
+dnspython>=2.4
+tzdata
